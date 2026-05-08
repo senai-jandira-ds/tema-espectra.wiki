@@ -39,4 +39,4 @@ Cronograma de Ocorrências: Sem ocorrência
 ---
 
 # Problemas com a definição do modelo conceitual do banco
-Tivemos atraso para definir um modelo do banco que todos concordassem, esse atraso acabou acarretando em outras entregas como a definição do modelo lógico, e scripts das tabelas e das procedures, views e triggers. Os as emendas de feriados támbem não estavam planejadas no cronograma, o que acabou interferindo no planeamento.
+Tivemos atraso para definir um modelo do banco que todos concordassem, esse atraso acabou acarretando em outras entregas como a definição do modelo lógico, e scripts das tabelas e das procedures, views e triggers. Os as emendas de feriados támbem não estavam planejadas no cronograma, o que acabou interferindo no planejamento.
